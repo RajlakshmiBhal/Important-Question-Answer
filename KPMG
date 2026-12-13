@@ -1,0 +1,209 @@
+--------------------------------------------------------------------BASIC JAVA QUESTIONS------------------------------------------------------------------------------------------------------------------------------
+
+What is the difference between == and .equals()?
+What is the difference between an abstract class and an interface?
+How do Method Overloading and Method Overriding differ?
+What is the difference between Stack memory and Heap memory?
+Is Java pass-by-value or pass-by-reference?
+How does Garbage Collection work, and how can memory leaks still occur in Java?
+What is the difference between String, StringBuilder, and StringBuffer?
+What does the final keyword do on variables, methods, and classes?
+How do this() and super() constructors work?
+What is the difference between final, finally, and finalize()?
+What is the difference between throw and throws?
+What is the difference between ArrayList and LinkedList?
+Difference between class and structure.
+
+----------------------------------------------------------------BASIC JAVASCRIPT QUESTION------------------------------------------------------------------------------------------------------------------------------
+
+What is the difference between null, undefined, and undeclared variables?
+What is the difference between var, let, and const?
+What is lexical scope, and how does the scope chain work?
+What are the differences between map(), filter(), reduce(), forEach(), find(), some(), and every()?
+What is a Promise, and what are its three states?
+How do async and await work under the hood, and how do you handle errors properly with them?
+How does fetch() handle HTTP error statuses (like 404 or 500) compared to network errors?
+How does Garbage Collection work in JavaScript engines like V8 (Mark-and-Sweep, generational collection)?
+What is "use strict" mode, and what behaviors does it change?
+What is the DOM (Document Object Model), and how does it differ from the BOM (Browser Object Model) and Virtual DOM?
+How do localStorage, sessionStorage, and Cookies differ in capacity, persistence, scope, and security?
+What is CORS (Cross-Origin Resource Sharing), and what triggers a preflight OPTIONS request?
+What is Same-Origin Policy (SOP), and what defines an "origin"?
+What are XSS (Cross-Site Scripting) and CSRF (Cross-Site Request Forgery), and how do you mitigate them in JavaScript?
+How do try...catch...finally blocks behave when return statements exist inside both try and finally?
+
+-------------------------------------------------------------------------BASIC REACT QUESTION--------------------------------------------------------------------------------------------------------------------------
+
+What is JSX, and how does Babel/SWC compile it into React.createElement or _jsx calls?
+What is the difference between an Element and a Component in React?
+What is the difference between Functional Components and Class Components?
+What are props in React, and why are they strictly read-only (immutable)?
+What is state in React, and how does it differ from props?
+How does React batch state updates (Automatic Batching in React 18+), and when does a component re-render?
+What is the children prop, and how do you use it for component composition?
+What is Conditional Rendering in React, and what are the common patterns (ternary, &&, early return)?
+Why is the key prop important when rendering lists, and why is using array index as a key an anti-pattern for dynamic lists?
+What are Controlled Components vs. Uncontrolled Components in forms?
+What are Synthetic Events in React, and how do they differ from native DOM events?
+What is Prop Drilling, and what are the different ways to avoid it?
+What are the Rules of Hooks, and why must Hooks always be called at the top level in the exact same order?
+How does useState work internally, and when should you use functional state updates (setCount(prev => prev + 1))?
+How does useEffect work, what is the role of its dependency array, and when does its cleanup function run?
+What is the difference between useEffect and useLayoutEffect?
+How does useRef work, and what are its two main use cases (DOM access and mutable instance values without re-renders)?
+What is forwardRef, and how does useImperativeHandle customize the exposed instance value? (Note: ref as a standard prop in React 19).
+How does useMemo work, and when does memoizing a calculation actually add unnecessary overhead?
+How does useCallback work, and how does it differ from useMemo?
+How does useReducer work, and when is it preferable over useState?
+How does the Context API (createContext, useContext) work, and what are its performance pitfalls with frequent updates?
+What are Custom Hooks, how do you design them, and how do they share logic without sharing state?
+What are the lifecycle phases of a React Class Component (mounting, updating, unmounting), and how do they map to Hooks?
+What is StrictMode in React, and why does it double-invoke render functions, effects, and state initializers in development?
+How do Code Splitting and Lazy Loading work with React.lazy() and <Suspense>?
+What is Server-Side Rendering (SSR), and how does Hydration work on the client?
+How do you handle race conditions and abort stale API requests inside useEffect?
+What is stale closure in React Hooks, how does it happen, and how do you fix it?
+How does conditional rendering affect component state and lifecycle (when does React preserve state vs. unmount and reset state)?
+How do you handle loading, error, empty, and success states cleanly in data-fetching components?
+
+-----------------------------------------------------------------------------BASIC NODE.JS QUESTION-----------------------------------------------------------------------------------------------------------------
+
+What is the difference between CommonJS (require / module.exports) and ES Modules (import / export) in Node.js, including native require(esm) support?
+How does Node.js module caching work, and what happens when two modules have a circular dependency?
+What is the purpose of package.json, package-lock.json, and Semantic Versioning (^ vs. ~)?
+How does Middleware work in Express, what is the (req, res, next) signature, and why does registration order matter?
+What is CORS (Cross-Origin Resource Sharing), how does the cors middleware configure origins/credentials, and what triggers a preflight OPTIONS request?
+How do JWT (JSON Web Token) authentication and session-based authentication differ in Express APIs, and how should refresh tokens be stored?
+What is the primary role of a Controller in backend architectures (MVC, Layered Architecture, Clean Architecture)?
+How do Controllers map service outcomes and domain errors to the right HTTP Status Codes (200 OK, 201 Created, 204 No Content, 400 Bad Request, 401 Unauthorized, 403 Forbidden, 404 Not Found, 409 Conflict, 422 Unprocessable Entity, 500 Internal Server Error)?
+What makes an API response envelope consistent across Controllers (e.g., standardizing data, meta, pagination, and error structures)?
+How do Controllers implement Pagination (page/limit vs. cursor-based), Filtering, and Sorting from query parameters without exposing raw SQL/ORM syntax?
+
+---------------------------------------------------------------------------BASIC SQL QUESTION--------------------------------------------------------------------------------------------------------------------
+
+What is the difference between SQL and NoSQL databases, and when would you choose one over the other?
+What are the five main categories of SQL commands (DDL, DML, DCL, TCL, DQL), and what commands belong to each?
+What is the logical order of execution of a SQL query (FROM, JOIN, WHERE, GROUP BY, HAVING, SELECT, DISTINCT, ORDER BY, LIMIT/OFFSET)?
+What is the difference between WHERE and HAVING clauses?
+What is the difference between DELETE, TRUNCATE, and DROP?
+How does NULL behave in SQL comparisons, aggregate functions (COUNT(*) vs. COUNT(column)), and IS NULL vs. = NULL?
+What are COALESCE(), NULLIF(), and IFNULL() / NVL() used for?
+What is the difference between IN, EXISTS, ANY, and ALL, and when does EXISTS outperform IN?
+Why does NOT IN return zero rows if the subquery result contains even a single NULL value?
+What is the difference between UNION and UNION ALL in terms of duplicates and performance?
+How do CASE WHEN expressions work, and how are they used for conditional aggregation (pivoting rows into columns)?
+What is the difference between CHAR and VARCHAR, and how do DECIMAL/NUMERIC differ from FLOAT/DOUBLE?
+What are the differences between INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN, CROSS JOIN, and SELF JOIN?
+In a LEFT JOIN, what is the difference between placing a filter condition in the ON clause versus the WHERE clause?
+What is a Correlated Subquery, and how does it differ from a standard (non-correlated) subquery?
+What is a CTE (Common Table Expression) (WITH clause), and when should you use a CTE vs. a subquery vs. a temporary table?
+How do Recursive CTEs work, and what are common use cases (e.g., org charts, category trees, bill of materials)?
+What are Window Functions (OVER, PARTITION BY, ORDER BY), and how do they differ from GROUP BY aggregations?
+What is the difference between ROW_NUMBER(), RANK(), and DENSE_RANK()?
+How do LAG(), LEAD(), FIRST_VALUE(), and LAST_VALUE() work for time-series and row-to-row comparisons?
+How do window frame clauses (ROWS BETWEEN vs. RANGE BETWEEN) affect running totals and moving averages?
+How do you find the Nth highest salary (or top N records per group) cleanly in SQL?
+How do you find and delete duplicate rows from a table while keeping one record?
+What are Primary Key, Foreign Key, Unique, Not Null, Check, and Default constraints?
+What is the difference between a Primary Key and a Unique Key?
+What is a Composite Key vs. a Surrogate Key vs. a Natural Key?
+What are ON DELETE CASCADE, ON DELETE SET NULL, and ON DELETE RESTRICT referential actions?
+What is Database Normalization, and what problems do 1NF, 2NF, 3NF, and BCNF solve?
+What is Denormalization, and when is it intentionally used in OLAP or high-read systems?
+What is the difference between OLTP (Online Transaction Processing) and OLAP (Online Analytical Processing) schemas (e.g., Star Schema vs. Snowflake Schema)?
+How does a Database Index work (B-Tree vs. Hash vs. GIN/Bitmap), and what is the trade-off for INSERT, UPDATE, and DELETE performance?
+What is the difference between a Clustered Index and a Non-Clustered Index?
+What is a Composite (Multi-Column) Index, and why does column order (the leftmost prefix rule) matter?
+What is a Covering Index (or Index-Only Scan), and how does it avoid table lookups?
+What are SARGable (Search ARGument-able) queries, and what anti-patterns prevent a query from using an index (e.g., wrapping indexed columns in functions like WHERE YEAR(created_at) = 2026 or leading wildcards LIKE '%abc')?
+How do you read an EXPLAIN / EXPLAIN ANALYZE execution plan (Seq Scan vs. Index Scan, Nested Loop vs. Hash Join vs. Merge Join, estimated vs. actual rows)?
+What causes the N+1 Query Problem, and how do you resolve it with joins or batched queries?
+What is Database Partitioning (Horizontal Range/List/Hash vs. Vertical), and how does it differ from Sharding?
+What are Views vs. Materialized Views, and when is a materialized view worth maintaining?
+What are Stored Procedures, Functions, and Triggers, and what are the risks of overusing triggers?
+What are the ACID properties (Atomicity, Consistency, Isolation, Durability), and how does Write-Ahead Logging (WAL) guarantee durability?
+What are the four SQL Transaction Isolation Levels (READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ, SERIALIZABLE)?
+What concurrency anomalies (Dirty Read, Non-Repeatable Read, Phantom Read, Lost Update) does each isolation level prevent?
+How does MVCC (Multi-Version Concurrency Control) allow readers and writers to operate without blocking each other?
+What is the difference between Optimistic Locking (version/timestamp columns) and Pessimistic Locking (SELECT ... FOR UPDATE)?
+What causes a Database Deadlock, how does the database engine detect and resolve it, and how can application queries prevent deadlocks?
+What is Connection Pooling, and why is opening a new database connection per HTTP request an anti-pattern?
+How do SQL Injection attacks work, and why do Parameterized Queries / Prepared Statements neutralize them?
+What is the difference between Replication (Primary-Replica, synchronous vs. asynchronous) and High Availability / Failover?
+How do OFFSET-based pagination and Keyset (Cursor-based) pagination differ in performance on tables with millions of rows?
+
+--------------------------------------------------------------------------BASIC WEB DEVELOPMENT QUESTION---------------------------------------------------------------------------------------------------------
+
+What are the most common HTTP request methods (GET, POST, PUT, PATCH, DELETE, OPTIONS), and which ones are safe or idempotent?
+What do the five categories of HTTP status codes (1xx, 2xx, 3xx, 4xx, 5xx) represent, and what are the most common codes (200, 201, 301, 304, 400, 401, 403, 404, 500, 502, 503)?
+What is the difference between synchronous and asynchronous execution in the browser (Event Loop, Promises, fetch)?
+What is a RESTful API, what are its core constraints, and how does JSON compare to XML as a data interchange format?
+What is CORS (Cross-Origin Resource Sharing), and why does the Same-Origin Policy block unauthorized cross-origin requests by default?
+What are XSS (Cross-Site Scripting) and CSRF (Cross-Site Request Forgery), and how do modern web applications defend against them?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
